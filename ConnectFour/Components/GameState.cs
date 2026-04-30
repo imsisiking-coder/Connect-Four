@@ -172,16 +172,20 @@ public class GameState
         }
 
         TheBoard[landingSpot] = PlayerTurn;
+        LastLandingSpot = landingSpot;
 
         return ConvertLandingSpotToRow(landingSpot);
 
     }
 
     public List<int> TheBoard { get; private set; } = new List<int>(new int[42]);
+    
+    public int LastLandingSpot { get; private set; } = -1;
 
     public void ResetBoard()
     {
         TheBoard = new List<int>(new int[42]);
+        LastLandingSpot = -1;
     }
 
     private byte ConvertLandingSpotToRow(int landingSpot)

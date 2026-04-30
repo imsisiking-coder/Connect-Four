@@ -29,7 +29,8 @@ div.board {
     z-index: -5;
     row-gap: 0;
     pointer-events: none;
-    border-left: 10px solid var(--board-bg)
+    border-left: 10px solid var(--board-bg);
+    position: relative;
 }
 
 span.container {
@@ -64,7 +65,7 @@ span.container {
     top: 0;
     position: absolute;
     display: block;
-    z-index: -8
+    z-index: 10;
 }
 
 .player1 {
@@ -113,32 +114,32 @@ span.container {
 
 .drop1 {
     animation-duration: 1s;
-    animation-name: drop1
+    animation-name: drop1;
 }
 
 .drop2 {
     animation-duration: 1.5s;
-    animation-name: drop2
+    animation-name: drop2;
 }
 
 .drop3 {
     animation-duration: 1.6s;
-    animation-name: drop3
+    animation-name: drop3;
 }
 
 .drop4 {
     animation-duration: 1.7s;
-    animation-name: drop4
+    animation-name: drop4;
 }
 
 .drop5 {
     animation-duration: 1.8s;
-    animation-name: drop5
+    animation-name: drop5;
 }
 
 .drop6 {
     animation-duration: 1.9s;
-    animation-name: drop6
+    animation-name: drop6;
 }
 
 @keyframes drop1 {
@@ -247,42 +248,4 @@ span.container {
     99% {
         transform: translateY(20.4em)
     }
-}
-div.board {
-    margin-top: 1em;
-    flex-wrap: wrap;
-    width: 30em;
-    height: 24em;
-    overflow: hidden;
-    display: inline-flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    z-index: -5;
-    row-gap: 0;
-    pointer-events: none;
-    border-left: 10px solid var(--board-bg);
-}
-
-span.container {
-    width: 4em;
-    height: 4em;
-    margin: 0;
-    padding: 4px;
-    overflow: hidden;
-    background-color: transparent;
-    position: relative;
-    z-index: -2;
-    pointer-events: none;
-}
-
-.container span {
-    width: 3.5em;
-    height: 3.5em;
-    border-radius: 50%;
-    box-shadow: 0 0 0 3em var(--board-bg);
-    left: 0px;
-    position: absolute;
-    display: block;
-    z-index: 5;
-    pointer-events: none;
 }
